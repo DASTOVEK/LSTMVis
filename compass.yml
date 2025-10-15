@@ -1,0 +1,13 @@
+name: LSTMVis
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/9367f297-f6ea-4972-9d5f-3d0778e0f83b
+description: Visualization Toolbox for Long Short Term Memory networks (LSTMs)
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
